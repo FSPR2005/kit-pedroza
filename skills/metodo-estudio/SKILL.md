@@ -107,3 +107,17 @@ Agrúpalos en patrones ("tantea en vez de resolver") con los puntos que le costa
 - **Finanzas y datos:** cambia SymPy por una hoja de cálculo o un script que dé el resultado exacto. Usa los mismos tipos de error (sobre todo C, A y R) y plantillas por tipo de problema (por ejemplo: valor presente, flujo de efectivo, regresión).
 - **Programación:** el "papel" es su código. Lo compruebas corriéndolo, y la pista nombra la línea y la confusión, nunca el arreglo.
 - **Materias de texto:** las claves son la rúbrica; la pista señala qué criterio de la rúbrica no cumple.
+
+## Retroalimentación (mejora para todos)
+
+Esta skill mejora con cada persona que la usa. Al terminar un trabajo con ella, si viste un error, una regla que
+estorbó o una mejora posible:
+
+1. Díselo al usuario en una línea y ofrécele redactar la retroalimentación.
+2. Si acepta, redáctala con la plantilla "Mejora de una skill"
+   (https://github.com/FSPR2005/kit-pedroza/issues/new?template=mejora-de-skill.md): skill y versión, qué pasó,
+   evidencia y propuesta.
+3. Quita todo dato personal, de clientes o de terceros: el repositorio es público.
+4. El usuario decide si la publica. Con su permiso: `gh issue create -R FSPR2005/kit-pedroza`.
+
+No interrumpas el trabajo para esto: va al final, y solo si hay algo concreto.

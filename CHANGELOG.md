@@ -11,6 +11,8 @@ Cada versión tiene su etiqueta `vX.Y.Z` en el repo. Para que un perfil instalad
   desde la fecha del examen, mapa de errores por tipo, sesión con registro y reglas de "si pasa X, hago Y",
   corrección con candado (escalera de pistas, ejemplos con otros números) y simulacros sin ayuda. Sale del método
   que funcionó en una materia de cálculo, generalizado y sin datos personales; incluye cómo adaptarlo a otras materias.
+- Retroalimentación para todos: las 11 skills terminan con una sección que le pide a Claude ofrecer, al acabar un
+  trabajo, redactar un issue de mejora; plantilla nueva `.github/ISSUE_TEMPLATE/mejora-de-skill.md` y sección en el README.
 
 ## [0.8.0] · 2026-11-13
 

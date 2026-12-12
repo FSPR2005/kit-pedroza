@@ -16,6 +16,15 @@ Skills propias. Cada una tiene una sola fuente: este repo.
 | `kit-persuasion` | Comunicar y persuadir sin manipular, y defenderse de la manipulación: cada técnica con su grado de evidencia y su límite ético |
 | `metodo-estudio` | Preparar un examen con Claude como entrenador que no da respuestas: plan desde la fecha del examen, corrección con candado y mapa de errores |
 
+## Retroalimentación: mejora el kit para todos
+
+Cada persona que usa estas skills las mejora para los demás. Cada skill termina con una sección que le pide a
+Claude, al acabar un trabajo, ofrecerte redactar lo que aprendiste: un error, una regla que estorbó o una mejora.
+Tú decides si se publica. Va como issue con la plantilla "Mejora de una skill":
+https://github.com/FSPR2005/kit-pedroza/issues/new?template=mejora-de-skill.md (sin datos personales, de clientes
+ni de terceros: el repo es público). Las mejoras que se aceptan entran por pull request y llegan a todos con
+`/plugin marketplace update`.
+
 ## Agentes
 
 Ocho agentes con modelo y esfuerzo fijos, para repartir trabajo sin gastar el modelo de la sesión
