@@ -122,3 +122,17 @@ No se sustituyen:
 ## Nota de gobernanza
 
 Skill personal. Todo cambio entra por el repo `kit-pedroza` y viaja por su marketplace.
+
+## Retroalimentación (mejora para todos)
+
+Esta skill mejora con cada persona que la usa. Al terminar un trabajo con ella, si viste un error, una regla que
+estorbó o una mejora posible:
+
+1. Díselo al usuario en una línea y ofrécele redactar la retroalimentación.
+2. Si acepta, redáctala con la plantilla "Mejora de una skill"
+   (https://github.com/FSPR2005/kit-pedroza/issues/new?template=mejora-de-skill.md): skill y versión, qué pasó,
+   evidencia y propuesta.
+3. Quita todo dato personal, de clientes o de terceros: el repositorio es público.
+4. El usuario decide si la publica. Con su permiso: `gh issue create -R FSPR2005/kit-pedroza`.
+
+No interrumpas el trabajo para esto: va al final, y solo si hay algo concreto.
