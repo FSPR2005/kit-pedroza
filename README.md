@@ -14,6 +14,7 @@ Skills propias. Cada una tiene una sola fuente: este repo.
 | `kit-rp` | Relaciones con prospectos: a quién ofrecerle qué, primer mensaje, CRM y llamada, sin mezclar ámbitos |
 | `kit-puntos-ciegos` | Encontrar lo que no estás viendo en un plan o una decisión, sin ceder a la insistencia |
 | `kit-persuasion` | Comunicar y persuadir sin manipular, y defenderse de la manipulación: cada técnica con su grado de evidencia y su límite ético |
+| `metodo-estudio` | Preparar un examen con Claude como entrenador que no da respuestas: plan desde la fecha del examen, corrección con candado y mapa de errores |
 
 ## Agentes
 
